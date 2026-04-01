@@ -1,0 +1,2 @@
+# proj_984-django-student-result-management-system
+A comprehensive web-based Student Result Management System built with Django framework that allows administrators to manage student records, subjects, and academic results while providing students with secure access to view their performance. The system automates grade calculations and provides efficient result searching capabilities using SQLite d
